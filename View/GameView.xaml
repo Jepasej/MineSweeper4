@@ -1,0 +1,51 @@
+﻿<UserControl x:Class="MineSweeper4.View.GameView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MineSweeper4.View"
+        mc:Ignorable="d"
+        Height="400" Width="300">
+    
+    <Grid
+    Background="BlanchedAlmond">
+        <Grid 
+        Height="90"
+        Width="290"
+        VerticalAlignment="Top"
+        Margin="5 5 5 5"
+        >
+
+            <Label
+            HorizontalAlignment="Left"
+            VerticalAlignment="Center"
+            Content="FLAGS"
+            Margin="5 5 5 5"/>
+
+            <Label
+            HorizontalAlignment="Right"
+            VerticalAlignment="Center"
+            Content="{Binding CurrentTime}"/>
+
+        </Grid>
+
+        <ContentControl
+        Height="290"
+        Width="290"
+        VerticalAlignment="Bottom"
+        Margin="5 5 5 5"
+        Content="{Binding GameGrid}"
+        Panel.ZIndex="1">
+        </ContentControl>
+        
+        <ContentControl
+        Height="290"
+        Width="290"
+        VerticalAlignment="Bottom"
+        Margin="5 5 5 5"
+        Content="{Binding MineGrid}"
+        Panel.ZIndex="2">
+        </ContentControl>
+
+    </Grid>
+</UserControl>

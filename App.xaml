@@ -1,0 +1,17 @@
+﻿<Application x:Class="MineSweeper4.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:MineSweeper4"
+             xmlns:views="clr-namespace:MineSweeper4.View"
+             xmlns:viewModels="clr-namespace:MineSweeper4.ViewModel"
+             xmlns:models="clr-namespace:MineSweeper4.Model"
+             >
+    <Application.Resources>
+        <DataTemplate DataType="{x:Type viewModels:MenuViewModel}">
+            <views:MenuView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:GameViewModel}">
+            <views:GameView/>
+        </DataTemplate>
+    </Application.Resources>
+</Application>
